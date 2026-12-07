@@ -148,3 +148,43 @@ img{max-width:100%}a{color:inherit}
     box-shadow:none;
   }
 }
+
+/* Banner atualizado: preencher toda a área sem faixas vazias */
+.hero-leak-visual{
+  width:100%;
+  min-width:0;
+  padding:0;
+  margin:0;
+  overflow:hidden;
+}
+.hero-leak-visual>img{
+  display:block;
+  width:100%;
+  max-width:none;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  object-position:center;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+@media(max-width:760px){
+  .hero-leak-visual{
+    width:100%;
+    max-width:100%;
+    padding:0;
+    margin:0;
+  }
+  .hero-leak-visual>img{
+    width:100%;
+    height:auto;
+    aspect-ratio:16/9;
+    object-fit:cover;
+    object-position:center;
+    border:0;
+    border-radius:0;
+  }
+}
