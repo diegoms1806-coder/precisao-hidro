@@ -123,3 +123,28 @@ img{max-width:100%}a{color:inherit}
     border-radius:12px;
   }
 }
+
+/* Banner da Precisão Hidro: largura total no celular, sem moldura ou margens laterais */
+@media(max-width:760px){
+  .hero-leak-visual{
+    width:100%;
+    max-width:100%;
+    box-sizing:border-box;
+    padding:18px 0 28px;
+    margin:0;
+    overflow:hidden;
+  }
+  .hero-leak-visual>img{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    aspect-ratio:16/9;
+    object-fit:contain;
+    margin:0;
+    padding:0;
+    border:0;
+    border-radius:0;
+    box-shadow:none;
+  }
+}
