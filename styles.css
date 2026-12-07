@@ -98,3 +98,28 @@ img{max-width:100%}a{color:inherit}
  .leak-callout span{font-size:10px}
 }
 @media(max-width:390px){.hero-problem .hero-copy{padding-left:6%;padding-right:6%}.hero-problem h1{font-size:42px}.leak-callout{max-width:150px}.leak-callout b{font-size:16px}.leak-callout span{font-size:9px}}
+
+/* Imagem promocional completa enviada pelo cliente: manter proporção e conteúdo integral */
+.hero-leak-visual>img{
+  position:relative;
+  inset:auto;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  aspect-ratio:3/2;
+  object-fit:contain;
+  border:0;
+  border-radius:16px;
+  box-shadow:0 20px 48px rgba(0,12,25,.35);
+}
+@media(max-width:760px){
+  .hero-leak-visual>img{
+    width:100%;
+    max-height:none;
+    aspect-ratio:3/2;
+    object-fit:contain;
+    border:0;
+    border-radius:12px;
+  }
+}
