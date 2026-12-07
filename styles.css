@@ -48,3 +48,53 @@ img{max-width:100%}a{color:inherit}
 .hero-services-link{display:inline-block;margin-top:17px}
 .contact-actions-footer{justify-content:flex-start;margin-top:24px}
 @media(max-width:760px){.contact-actions{display:grid;grid-template-columns:1fr;width:100%;gap:11px}.contact-button{width:100%;min-height:58px;font-size:15px}.hero-services-link{margin-top:15px}.contact-actions-footer{margin-top:22px}}
+
+/* Hero reformulado: foco na dor do cliente e contato imediato */
+.hero.hero-problem{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:650px;background:radial-gradient(circle at 10% 0%,#104e70 0,transparent 42%),linear-gradient(130deg,#082b46,#041d31)}
+.hero-problem .hero-copy{padding-top:58px;padding-bottom:58px;background:transparent}
+.hero-problem h1{font-size:clamp(48px,5.2vw,72px);line-height:1.02;margin:24px 0 17px}
+.hero-problem h1 em{color:#ffd21f}
+.hero-problem .hero-lead{font-size:16px;line-height:1.65;max-width:560px}
+.hero-problem .hero-lead strong{color:#fff}
+.hero-benefits{display:grid;gap:14px;margin:27px 0 0}
+.hero-benefits>div{display:flex;align-items:center;gap:12px}
+.hero-benefits>div>span{flex:0 0 32px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#19c94d;color:#fff;font-size:21px;font-weight:900;box-shadow:0 3px 12px #001a2a80}
+.hero-benefits p{margin:0}
+.hero-benefits b,.hero-benefits small{display:block}
+.hero-benefits b{font-size:13px;color:#fff;font-weight:800}
+.hero-benefits small{font-size:11px;color:#c3dce8;margin-top:3px}
+.hero-problem .hero-actions{display:grid;grid-template-columns:1fr;gap:12px;margin-top:28px;max-width:560px}
+.hero-problem .contact-button{width:100%;min-height:66px;justify-content:center;font-size:17px;border-radius:12px}
+.hero-problem .contact-button-whatsapp{background:#08ad61;box-shadow:0 8px 22px #001a2a66}
+.hero-problem .contact-button-whatsapp small{display:block;flex-basis:100%;font-size:11px;font-weight:500;margin-top:-7px}
+.hero-problem .contact-button-phone{border:2px solid #65d9ee}
+.hero-location{font-size:11px;font-weight:700;color:#d4e8f0;margin:20px 0 0;line-height:1.6}
+.hero-leak-visual{min-height:650px;display:flex;align-items:center;justify-content:center;padding:34px 28px;background:radial-gradient(circle at 55% 45%,#0c5b82,#06263f 72%)}
+.hero-leak-visual>img{position:relative;inset:auto;width:100%;height:auto;max-height:560px;aspect-ratio:4/3;object-fit:cover;border:7px solid #f8c91d;border-radius:48% 48% 46% 46%;box-shadow:0 24px 55px #00152399}
+.hero-leak-visual .visual-tag{left:30px;bottom:30px}
+.leak-callout{position:absolute;z-index:2;right:18px;top:54px;max-width:245px;padding:17px 20px;background:#ffd21f;color:#111b22;transform:rotate(5deg);box-shadow:0 10px 28px #00152366;border-radius:5px;text-align:center}
+.leak-callout b,.leak-callout span{display:block}
+.leak-callout b{font:900 23px Manrope,Arial,sans-serif;line-height:1}
+.leak-callout span{font:900 13px/1.25 Manrope,Arial,sans-serif;margin-top:5px}
+@media(max-width:1050px){.hero-problem .hero-copy{padding-right:28px}.hero-problem h1{font-size:clamp(44px,5.5vw,62px)}.hero-leak-visual{padding:24px 16px}.leak-callout{right:8px;top:40px;max-width:205px}}
+@media(max-width:760px){
+ .hero.hero-problem{display:flex;flex-direction:column;min-height:0}
+ .hero-problem .hero-copy{order:1;padding:42px 7% 28px}
+ .hero-problem h1{font-size:clamp(44px,11vw,58px);margin:18px 0 14px}
+ .hero-problem .hero-lead{font-size:13px;line-height:1.7}
+ .hero-benefits{gap:12px;margin-top:22px}
+ .hero-benefits>div>span{flex-basis:29px;width:29px;height:29px;font-size:19px}
+ .hero-benefits b{font-size:11px}
+ .hero-benefits small{font-size:9px}
+ .hero-problem .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+ .hero-problem .contact-button{min-height:62px;font-size:15px}
+ .hero-problem .contact-button-whatsapp small{font-size:10px}
+ .hero-location{font-size:10px;margin-top:15px}
+ .hero-leak-visual{order:2;width:100%;min-height:0;height:auto;padding:22px 7% 36px}
+ .hero-leak-visual>img{width:100%;max-height:none;aspect-ratio:1.22;object-fit:cover;border-width:5px;border-radius:28px}
+ .hero-leak-visual .visual-tag{left:9%;bottom:48px;font-size:7px;padding:10px 11px}
+ .leak-callout{right:8%;top:34px;max-width:175px;padding:12px 14px}
+ .leak-callout b{font-size:18px}
+ .leak-callout span{font-size:10px}
+}
+@media(max-width:390px){.hero-problem .hero-copy{padding-left:6%;padding-right:6%}.hero-problem h1{font-size:42px}.leak-callout{max-width:150px}.leak-callout b{font-size:16px}.leak-callout span{font-size:9px}}
